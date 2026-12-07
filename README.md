@@ -1,5 +1,9 @@
 # Hi, I'm Madhav 👋
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/23e9449d-9ce9-4b8b-a60d-3d89e0eeea94" width="400" alt="Welcome to Your Website" />
+</p>
+
 ## About Me:
 B.Tech student (Instrumentation & Control) at NIT Jalandhar, building towards a full-stack developer role.
 
@@ -55,22 +59,3 @@ B.Tech student (Instrumentation & Control) at NIT Jalandhar, building towards a 
 ![MATLAB](https://img.shields.io/badge/MATLAB-black?style=for-the-badge&logo=mathworks&logoColor=%230076A8)
 
 ![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=firefox&logoColor=%23FF7139)
-<!--
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=madhavgupta-prog&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=madhavgupta-prog&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=madhavgupta-prog&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=madhavgupta-prog&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=madhavgupta-prog&limit=5&theme=transparent&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=madhavgupta-prog&icon=0&color=0)](https://visitcount.itsvg.in)
--->
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
