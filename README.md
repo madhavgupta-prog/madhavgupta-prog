@@ -1,8 +1,4 @@
-# Hi, I'm Madhav 👋
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/23e9449d-9ce9-4b8b-a60d-3d89e0eeea94" width="400" alt="Welcome to Your Website" />
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&width=435&lines=Hi%2C+I'm+Madhav+%F0%9F%91%8B)](https://git.io/typing-svg)
 
 ## About Me:
 B.Tech student (Instrumentation & Control) at NIT Jalandhar, building towards a full-stack developer role.
